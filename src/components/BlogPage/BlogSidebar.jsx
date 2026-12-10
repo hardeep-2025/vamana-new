@@ -41,7 +41,7 @@ const BlogSidebar = () => {
                                     <a key={i} href={"/blog/"+item.url}>
                                         <p className="blog_list_title">{item.title}</p>
                                     </a>
-                                    <p className="blog_list_date">{item.date}</p>
+                                    {/* <p className="blog_list_date">{item.date}</p> */}
                                 </div>
                             </div>
                         ))

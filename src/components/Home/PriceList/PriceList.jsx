@@ -26,7 +26,7 @@ const PriceList = () => {
                     <div className="rearNO flex flex-col font-semibold gap-2 text-[16px] text-white">
                         <span>RERA Number : PBRERA-SAS79-PR1018</span>
                         {/* <span>Contact Number : +91 7339903423</span> */}
-                        <span>Contact Number : +91 7717689799</span>
+                        <span>Contact Number : +91 9872163358</span>
 
                         
  

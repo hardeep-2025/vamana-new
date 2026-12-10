@@ -126,7 +126,7 @@ const Footer = () => {
                                     <ul className="flex flex-row gap-[20px]">
                                         {social.map((item, i) =>(
                                             <li key={i} className="bg-primary-yellow rounded-full size-[30px] flex items-center justify-center">
-                                                <a href={item.linkTo} >
+                                                <a className="" href={item.linkTo} >
                                                 <img src={item.icon} alt="hi" className="text-base text-white"/></a>
                                             </li>
                                         ))}

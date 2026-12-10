@@ -103,7 +103,7 @@ const BlogDetail = () => {
                             <Row>
                                 <Col lg={8}>
                                     <h1 className="main_heading blog_details_heading">{title}</h1>
-                                    <p className="paragraph">Posted On: {date}</p>
+                                    {/* <p className="paragraph">Posted On: {date}</p> */}
 
                                     <div className="thumbnail-img padding-top-bolg">
                                         <img src={image ? `${process.env.REACT_APP_API_URL}/uploads/${image}` : defaultImage} alt={imageAlt ? imageAlt : title} className="blog-details-image border" />

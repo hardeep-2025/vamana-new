@@ -107,7 +107,7 @@ const BlogPage = () => {
                                                     </a>
                                                     
                                                     <Card.Body>
-                                                        <Card.Subtitle className="mb-2 text-muted">{item.date}</Card.Subtitle>
+                                                        {/* <Card.Subtitle className="mb-2 text-muted">{item.date}</Card.Subtitle> */}
 
                                                         <a key={index} href={"/blog/"+item.url}>
                                                             <Card.Title>{item.title}</Card.Title>

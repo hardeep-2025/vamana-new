@@ -221,9 +221,9 @@ const Header = () => {
                   </Link> */}
 
 
-<Link to={"tel:+917717689799"} className="header_call blink">
+<Link to={"tel:+919872163358 "} className="header_call blink">
                     <img src={phoneIcon} alt="Phone" className="phone_icon" />
-                    +91 7717689799
+                    +91 9872163358 
                   </Link>
 
 
@@ -244,7 +244,7 @@ const Header = () => {
 
 
 
-         <a href="https://wa.me/+917717689799" rel="noreferrer" target="_blank">
+         <a href="https://wa.me/+919872163358 " rel="noreferrer" target="_blank">
           <img src={whatsappIcon} alt="Whatsapp" className="header_btns_float whatsapp" />
         </a>
 
