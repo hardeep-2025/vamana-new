@@ -19,7 +19,7 @@ const RequestDetailsForm = () => {
         }
       }}
       className="form_popup"
-      aria-hidden="false"
+      aria-labelledby="price-list-title"
       sx={{
         "& .MuiDialog-container": {
           "& .MuiPaper-root": {
@@ -32,7 +32,6 @@ const RequestDetailsForm = () => {
           },
         },
       }}
-      aria-modal="true"
     >
       <div className="flex flex-col popup-form">
         <div className="flex justify-end ">

@@ -1,0 +1,7 @@
+# Vamana Residences
+
+> Website of Vamana Residences.
+
+## Pages
+- [Home](https://vamanaresidences.com/): Main page
+- [Blog](https://vamanaresidences.com/blog): Articles and updates

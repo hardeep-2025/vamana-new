@@ -2,25 +2,30 @@
 /* @tailwind components; */
 @tailwind utilities;
 
-@font-face {
+/* @font-face {
   font-family: "Poppins";
-  src: url('./assests/fonts/Poppins-Regular.ttf');
-}
+  src: url('./assests/fonts/Poppins-Regular.woff2') format('woff2');
+  font-display: optional;
+} */
 @font-face {
   font-family: "Poppins-Medium";
-  src: url('./assests/fonts/Poppins-Medium.ttf');
+  src: url('./assests/fonts/Poppins-Medium.woff2') format('woff2');
+  font-display: swap;
 }
 @font-face {
   font-family: "Poppins-Bold";
-  src: url('./assests/fonts/Poppins-Bold.ttf');
+  src: url('./assests/fonts/Poppins-Bold.woff2') format('woff2');
+  font-display: swap;
 }
 @font-face {
   font-family: "Poppins-SemiBold";
-  src: url('./assests/fonts/Poppins-SemiBold.ttf');
+  src: url('./assests/fonts/Poppins-SemiBold.woff2') format('woff2');
+  font-display: swap;
 }
 @font-face {
   font-family: "Sansation";
-  src: url('./assests/fonts/Sansation-Light.ttf');
+  src: url('./assests/fonts/Sansation-Light.woff2') format('woff2');
+  font-display: swap;
 }
 html {
   scroll-behavior: smooth;

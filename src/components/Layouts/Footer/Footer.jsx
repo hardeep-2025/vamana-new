@@ -97,7 +97,12 @@ const Footer = () => {
 
                         <div className="flex flex-col md:flex-row gap-[20px] justify-between pb-8 mt:pb-16 max-[767px]:gap-[70px] ">
                             <div className="w-full flex flex-col gap-[15px] md:border-r border-primary-yellow footer-columns column-first max-[767px]:align-left">
-                                <NavLink to="/" className="block w-auto sm:w-max" reloadDocument={true}>
+                                <NavLink
+                                to="/"
+                                className="block w-auto sm:w-max"
+                                reloadDocument={true}
+                                aria-label="Vamana Residences home"
+                                >                                
                                 <LazyLoadImage
                                     src={logo}
                                     alt="Vamana Arvindam"
